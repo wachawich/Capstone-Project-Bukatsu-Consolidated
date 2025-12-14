@@ -1,0 +1,9 @@
+[submodule "AI-Server"]
+	path = AI-Server
+	url = https://github.com/wachawich/Bukatsu-AI
+[submodule "WebApp"]
+	path = WebApp
+	url = https://github.com/wachawich/Bukatsu-WebApp
+[submodule "Server"]
+	path = Server
+	url = https://github.com/wachawich/Bukatsu-API
